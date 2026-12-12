@@ -32,8 +32,8 @@ export default function About() {
         className="portrait"
         src="/images/arwin.jpeg"
         alt={profile.fullName}
-        width={500}
-        height={500}
+        width={800}
+        height={800}
         style={{
           objectFit: "cover",
         }}

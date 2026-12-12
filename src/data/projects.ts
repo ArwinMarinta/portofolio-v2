@@ -56,7 +56,7 @@ export const projects: Project[] = [
     status: "Active",
     thumbnail: "/images/project/fms.png",
     role: "Co-Technology Lead & Full-stack Engineer",
-    company: "Minergo Systems",
+    company: "Minergo Systems - Jobsite Borneo Indobara",
     featured: true,
     description:
       "A real-time fleet management system for monitoring and optimizing mining and hauling operations.",
@@ -65,15 +65,63 @@ export const projects: Project[] = [
       "A centralized operational platform designed to monitor, manage, and optimize fleet and heavy equipment operations at mining sites. The system supports real-time tracking, hauling cycles, trip management, daily task assignments, and operational performance monitoring.",
 
     technologies: [
+      // Programming Languages
+      "JavaScript",
+      "TypeScript",
+      "Go",
+      "PHP",
+
+      // Frontend
       "React.js",
+      "Tailwind CSS",
+      "Redux",
+      "SWR",
+
+      // Backend
+      "Node.js",
       "Express.js",
+
+      // Database & Caching
+      "MySQL",
+      "PostgreSQL",
+      "MongoDB",
       "Redis",
+
+      // Object-Relational Mapping (ORM)
+      "Sequelize",
+      "Prisma",
+
+      // Message Broker & Event Streaming
+      "RabbitMQ",
       "Apache Kafka",
+
+      // Real-time Communication
       "MQTT",
       "WebSocket",
+      "Socket.IO",
+
+      // IoT & Telematics Integration
       "Traccar",
       "MDVR",
-      "CanBus"
+      "CAN Bus",
+      "AEBS",
+
+      // Version Control
+      "Git",
+      "GitLab",
+
+      // DevOps, Infrastructure & CI/CD
+      "Docker",
+      "Kubernetes",
+      "Jenkins",
+
+      // Monitoring & Observability
+      "Grafana",
+      "Sentry",
+      "GlitchTip",
+
+      // Load & Performance Testing
+      "k6",
     ],
 
     features: [
@@ -100,24 +148,54 @@ export const projects: Project[] = [
     status: "Active",
     thumbnail: "/images/project/Screenshot 2026-12-11 at 22.54.53.png",
     role: "Co-Technology Lead & Full-stack Engineer",
-    company: "Minergo Systems",
-
+    company: "Minergo Systems - Jobsite Borneo Indobara",
     featured: true,
-
-    description:
-      "A real-time charging management platform for monitoring and optimizing electric vehicle charging operations.",
-
-    overview:
-      "An integrated charging management system designed to monitor charging station availability, manage charging sessions and reservations, estimate charging duration, and support electric vehicle operations through real-time device communication.",
+    description: "A real-time charging management platform for monitoring and optimizing electric vehicle charging operations.",
+    overview:"An integrated charging management system designed to monitor charging station availability, manage charging sessions and reservations, estimate charging duration, and support electric vehicle operations through real-time device communication.",
 
     technologies: [
+      // Programming Languages
+      "JavaScript",
+      "TypeScript",
+      "Go",
+      // Frontend
       "React.js",
+      "Tailwind CSS",
+      "Redux",
+      "SWR",
+      // Backend
+      "Node.js",
       "Express.js",
+      // Database & Caching
+      "MySQL",
+      "PostgreSQL",
+      "MongoDB",
       "Redis",
+      // Object-Relational Mapping (ORM)
+      "Sequelize",
+      // Message Broker & Event Streaming
+      "RabbitMQ",
       "Apache Kafka",
+      // Real-time Communication
       "MQTT",
       "WebSocket",
-
+      "Socket.IO",
+      // IoT & Telematics Integration
+      "Traccar",
+      "CAN Bus",
+      // Version Control
+      "Git",
+      "GitLab",
+      // DevOps, Infrastructure & CI/CD
+      "Docker",
+      "Kubernetes",
+      "Jenkins",
+      // Monitoring & Observability
+      "Grafana",
+      "Sentry",
+      "GlitchTip",
+      // Load & Performance Testing
+      "k6",
     ],
 
     features: [
@@ -140,9 +218,10 @@ export const projects: Project[] = [
     name: "On-Board Unit",
     category: "Professional",
     platform: "Web & Mobile",
+    thumbnail: "/images/project/WhatsApp Image 2026-12-12 at 08.42.50.jpeg",
     status: "Active",
-    role: "Backend Engineer",
-    company: "Minergo Systems",
+    role: "Co-Technology Lead & Backend Engineer",
+    company: "Minergo Systems - Jobsite Borneo Indobara",
     featured: true,
     description: "An integrated on-board system supporting real-time mining vehicle operations and device communication.",
     overview:
@@ -176,9 +255,9 @@ export const projects: Project[] = [
     category: "Professional",
     platform: "Web & Mobile",
     status: "Active",
-
-    role: "Backend Engineer",
-    company: "Minergo Systems",
+    thumbnail: "/images/project/Screenshot 2026-12-10 at 12.40.45.png",
+    role: "Co-Technology Lead & Backend Engineer",
+    company: "Minergo Systems - Jobsite Borneo Indobara",
 
     featured: true,
 
@@ -231,6 +310,7 @@ export const projects: Project[] = [
       "A villa booking platform designed to simplify accommodation discovery and reservations. The platform provides villa information, booking packages, availability details, reservation submissions, and administrative booking management.",
 
     technologies: [
+      "TypeScript",
       "Next.js",
       "Express.js",
       "PostgreSQL",
@@ -270,6 +350,7 @@ export const projects: Project[] = [
       "A frontend redevelopment of the Sentra Kekayaan Intelektual information system designed to improve usability, streamline intellectual property submissions, and support institutional intellectual property management.",
 
     technologies: [
+      "TypeScript",
       "React.js",
       "Tailwind CSS",
       "Redux",
@@ -392,6 +473,7 @@ export const projects: Project[] = [
       "A personal web application designed to provide an online marketplace for anime costume rentals, allowing users to explore a wide selection of costumes, view product information, place orders, and rent costumes online.",
 
     technologies: [
+      "NestJS",
       "Flutter",
       "Dart",
       "Bloc",

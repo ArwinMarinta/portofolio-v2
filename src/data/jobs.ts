@@ -86,13 +86,51 @@ export const jobs: JobCompany[] = [
         ],
 
         technologies: [
-          "REST API",
-          "Apache Kafka",
+          // Programming Languages
+          "JavaScript",
+          "TypeScript",
+          "Go",
+          "PHP",
+          // Frontend
+          "React.js",
+          "Tailwind CSS",
+          "Redux",
+          "SWR",
+          // Backend
+          "Node.js",
+          "Express.js",
+          // Database & Caching
+          "MySQL",
+          "PostgreSQL",
+          "MongoDB",
           "Redis",
+          // Object-Relational Mapping (ORM)
+          "Sequelize",
+          "Prisma",
+          // Message Broker & Event Streaming
+          "RabbitMQ",
+          "Apache Kafka",
+          // Real-time Communication
           "MQTT",
           "WebSocket",
-          "Traccar",
+          "Socket.IO",
+          // IoT & Telematics Integration
           "MDVR",
+          "Traccar",
+          "CAN Bus",
+          // Version Control
+          "Git",
+          "GitLab",
+          // DevOps, Infrastructure & CI/CD
+          "Docker",
+          "Kubernetes",
+          "Jenkins",
+          // Monitoring & Observability
+          "Grafana",
+          "Sentry",
+          "GlitchTip",
+          // Load & Performance Testing
+          "k6",
         ],
       },
     ],

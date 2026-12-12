@@ -62,6 +62,8 @@ export const skills = [
       "Jenkins",
       "GitHub",
       "GitLab",
+      "Nginx",
+      "VPS"
     ].join(","),
   ],
   [
@@ -82,6 +84,7 @@ export const skills = [
       "Grafana",
       "k6",
       "Postman",
+      "GlitchTip",
     ].join(","),
   ],
   [

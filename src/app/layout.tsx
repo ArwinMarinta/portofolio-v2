@@ -8,8 +8,14 @@ import ScrollPixelEffect from "@/components/effects/ScrollPixelEffect";
 import ScrollReveal from "@/components/effects/ScrollReveal";
 
 export const metadata: Metadata = {
-  title: "Wynn. — Arwin Marinta",
+  title: "WYNN. — Arwin Marinta",
   description: "Full Stack Developer portfolio",
+
+  icons: {
+    icon: "/images/Logo WYNN.png",
+    shortcut: "/images/Logo WYNN.png",
+    apple: "/images/Logo WYNN.png",
+  },
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
